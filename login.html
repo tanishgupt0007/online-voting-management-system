@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Voting System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-page">
+  <!-- Animated Background -->
+  <div class="animated-bg"></div>
+
+  <div class="login-wrapper">
+    <div class="login-container login-user-side">
+      <!-- Logo and Title -->
+      <div class="login-header">
+        <div class="logo-wrapper">
+          <img src="mylogo.jpeg" alt="Voting Logo" class="login-logo">
+        </div>
+        <h1>Voting System</h1>
+        <p class="subtitle">Cast your vote securely</p>
+      </div>
+
+      <!-- Tab Switcher -->
+      <div class="tab-switcher">
+        <button id="signInBtn" class="tab-btn active">
+          <span class="tab-icon">🔓</span>
+          Sign In
+        </button>
+        <button id="signUpBtn" class="tab-btn">
+          <span class="tab-icon">✨</span>
+          Sign Up
+        </button>
+      </div>
+
+      <!-- Sign In Form -->
+      <form id="signInForm" class="auth-form active">
+        <div class="form-group">
+          <label for="loginEmail">Email Address</label>
+          <div class="input-wrapper">
+            <span class="input-icon">📧</span>
+            <input type="email" id="loginEmail" placeholder="your@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="loginPassword">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔐</span>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Sign In</button>
+        <p id="loginError" class="error-message"></p>
+        <div class="security-badge">Secure 256-bit encryption</div>
+      </form>
+
+      <!-- Sign Up Form -->
+      <form id="signUpForm" class="auth-form">
+        <div class="form-group">
+          <label for="registerEmail">Email Address</label>
+          <div class="input-wrapper">
+            <span class="input-icon">📧</span>
+            <input type="email" id="registerEmail" placeholder="your@email.com" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="registerUsername">Username</label>
+          <div class="input-wrapper">
+            <span class="input-icon">👤</span>
+            <input type="text" id="registerUsername" placeholder="Choose a username" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="registerPassword">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔐</span>
+            <input type="password" id="registerPassword" placeholder="Create a strong password" required />
+          </div>
+          <div id="passwordStrengthIndicator" class="password-strength-indicator">
+            <div id="strengthBar" class="strength-bar"></div>
+            <p id="strengthText" class="strength-text"></p>
+            <div id="requirementsList" class="requirements-list">
+              <p class="requirement-title">Password must contain:</p>
+              <div class="requirement" id="req-length">
+                <span class="requirement-icon">❌</span>
+                <span class="requirement-text">At least 8 characters</span>
+              </div>
+              <div class="requirement" id="req-uppercase">
+                <span class="requirement-icon">❌</span>
+                <span class="requirement-text">At least one uppercase letter (A-Z)</span>
+              </div>
+              <div class="requirement" id="req-lowercase">
+                <span class="requirement-icon">❌</span>
+                <span class="requirement-text">At least one lowercase letter (a-z)</span>
+              </div>
+              <div class="requirement" id="req-number">
+                <span class="requirement-icon">❌</span>
+                <span class="requirement-text">At least one number (0-9)</span>
+              </div>
+              <div class="requirement" id="req-special">
+                <span class="requirement-icon">❌</span>
+                <span class="requirement-text">At least one special character (!@#$%^&*)</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Create Account</button>
+        <p id="registerError" class="error-message"></p>
+        <div class="security-badge">Secure 256-bit encryption</div>
+      </form>
+    </div>
+
+    <!-- Admin Login Section -->
+    <div class="login-container login-admin-side">
+      <div class="login-header">
+        <div class="admin-badge">🔐</div>
+        <h2>Admin Portal</h2>
+        <p class="subtitle">Administrator Access</p>
+      </div>
+
+      <!-- Admin Login Form -->
+      <form id="adminLoginForm" class="auth-form active">
+        <div class="form-group">
+          <label for="adminEmail">Admin Email</label>
+          <div class="input-wrapper">
+            <span class="input-icon">📧</span>
+            <input type="email" id="adminEmail" placeholder="Enter admin email" required />
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="adminPassword">Password</label>
+          <div class="input-wrapper">
+            <span class="input-icon">🔐</span>
+            <input type="password" id="adminPassword" placeholder="Enter admin password" required />
+          </div>
+        </div>
+
+        <button type="submit" class="btn-submit">Admin Login</button>
+        <p id="adminError" class="error-message"></p>
+        <div class="security-badge">Secure 256-bit encryption</div>
+      </form>
+    </div>
+  </div>
+
+  <script src="login.js"></script>
+</body>
+</html>

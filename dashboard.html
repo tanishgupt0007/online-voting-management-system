@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Voting Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="dashboard-page">
+  <!-- Top Navigation -->
+  <header class="top-bar">
+    <div class="header-left">
+      <h1 class="header-title">🗳️ Voting System</h1>
+    </div>
+    <div class="user-info">
+      <span id="welcomeUser" class="welcome-text"></span>
+      <button id="logoutBtn" class="btn-logout">Logout</button>
+    </div>
+  </header>
+
+  <main class="dashboard-container">
+    <!-- Welcome Section -->
+    <section class="welcome-section">
+      <h1>Welcome to the Voting System</h1>
+      <p>Choose an election below to cast your vote</p>
+    </section>
+
+    <!-- Elections Grid -->
+    <div id="electionsGrid" class="elections-grid"></div>
+  </main>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Voting System - Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="voting-page">
+  <!-- Top Navigation Bar -->
+  <header class="top-bar">
+    <div class="header-left">
+      <h1 class="header-title">🗳️ Voting System</h1>
+    </div>
+    <div class="user-info">
+      <span id="welcomeUser" class="welcome-text"></span>
+      <button id="logoutBtn" class="btn-logout">Logout</button>
+    </div>
+  </header>
+
+  <main class="voting-container">
+    <!-- ELECTION SELECTOR -->
+    <section class="election-section">
+      <div class="section-header">
+        <h2>📋 Select an Election</h2>
+        <p class="subtitle">Choose your election and cast your vote</p>
+      </div>
+      
+      <div class="election-selector">
+        <select id="electionSelect" class="election-dropdown"></select>
+      </div>
+    </section>
+
+    <!-- CANDIDATES LIST -->
+    <section class="candidates-section">
+      <div class="candidates-header">
+        <h2 id="electionTitle">Candidates</h2>
+      </div>
+      <div id="candidateList" class="candidate-grid"></div>
+    </section>
+
+  </main>
+
+  <!-- Voting page JS -->
+  <script src="script.js"></script>
+</body>
+</html>
